@@ -22,6 +22,7 @@ import responses as rsps
 # clients sys.exit() if their endpoint env vars are absent.
 os.environ.setdefault("SYSTEM", "lucos_dns")
 os.environ.setdefault("LOGANNE_ENDPOINT", "http://fake-loganne/events")
+os.environ.setdefault("KEY_LUCOS_LOGANNE", "test-key")
 os.environ.setdefault("SCHEDULE_TRACKER_ENDPOINT", "http://fake-tracker/v2/report-status")
 os.environ.setdefault("CONFIGY_ENDPOINT", "http://fake-configy")
 os.environ.setdefault("ZONES_PATH", "/tmp/")
